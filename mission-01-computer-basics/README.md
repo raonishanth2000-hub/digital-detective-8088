@@ -1,4 +1,10 @@
-## Know Your Computer
+# Mission 1 — Know your computer
+
+## 1. Task / objective
+Understand how a computer takes input, processes it, gives output and stores the result (IPOS).
+
+## 2. Work completed
+### Task 1.1 — Know Your Computer (IPOS)
 
 |Stage|What happens in your example|Possible hardware/software|
 |--|--|--|
@@ -9,7 +15,7 @@
 
 I use keyboard to enter the password to login to my google account, a memory is created on the tabs we open. The screen shows the tabs and sites we opened which comes under output part. The code that we saved, gets stored in the drives(SSD oe HDD).
 
-# Hardware and Software
+### Task 1.2 — Hardware and Software
 
 | Item/software name | Hardware or software? | Software type (if applicable) | Purpose |
 | :--- | :--- | :--- | :--- |
@@ -20,7 +26,7 @@ I use keyboard to enter the password to login to my google account, a memory is 
 | Mouse | Hardware | Not applicable | Used to select, navigate, or point |
 
 
-# Computer systems
+### Task 1.3 — Computer systems
 
 | System | Main purpose | One input | One output |
 | :--- | :--- | :--- | :--- |
@@ -28,7 +34,22 @@ I use keyboard to enter the password to login to my google account, a memory is 
 | ATM | Used to take cash | Keypad | Screen to display |
 | Traffic signal | Control traffic | Time triggers | coloured lights |
 
+## 3. Commands / tools used
+- No commands used.
 
---- No commands used
+## 4. My understanding
+- Got some information related to what input and output systems is, how different sytems obtain their inputs and what outputs are given by them. What input does traffic signal take.
 
---- Got some information related to what input and output systems does traffic light have.
+## 5. Difficulties faced
+What the input is for the traffic system, nothing much was difficult for me.
+
+## 6. How I resolved them
+Searched it in google.
+
+## 7. Evidence / files
+- `README.md` (all three tables are in this file)
+
+## 8. Commit details
+Commit message - "Complete computer basics and IPOS mission"
+
+Committed and pushed to GitHub on the master branch.
